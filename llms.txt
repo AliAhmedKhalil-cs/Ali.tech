@@ -1,0 +1,37 @@
+# Ali Ahmed Khalil
+
+> Ali Ahmed Khalil (also known online as Ali Kassap / علي كساب) is a Data Science & AI student in Cairo, Egypt, building practical AI-powered software. Headline: Data Science & AI Student | Applied AI & Software Development.
+
+## Profile
+- Education: B.Sc. Data Science & Artificial Intelligence, Elsewedy University of Technology, Sep 2024 – expected Sep 2028; degree awarded by Amity University Dubai.
+- Work: Web & Infrastructure Specialist, Halon Group for Industries (May 2025 – present, contract) — company websites, domains/DNS/SSL/hosting/VPS, corporate email (SPF/DKIM/DMARC), website security reviews.
+- Internship: IT & Network Intern, Baheya Foundation (Jul 2024 – Jul 2025, 190 training hours).
+- Teaching: Programming Instructor for Kids, Future Academy (Aug–Sep 2024).
+- Programme: Future Tech Leaders participant, Children's Cancer Hospital Egypt 57357 (Aug 2026, 36 hours).
+- Leadership/volunteering: Pioneers Parliament (since 2020), Ministry of Youth and Sports events (since Jun 2023), volunteering at 57357 (since Oct 2023) and Baheya (since May 2023).
+- Languages: Arabic (native), English (Intermediate, B1).
+
+## Selected projects
+- TheraSight (in development): student capstone, team leader; breast thermography assessment-support concept, not a diagnostic system. Contributions: dataset collection, team leadership, Baheya committee discussions, model training.
+- SmartPharmacy (prototype): React/TypeScript/Express/PostgreSQL pharmacy app, 30 seeded drugs, 5 pharmacies, 8 interaction rules; not clinically validated.
+- Wind-Architecture / Smart Campus AI (prototype): Streamlit + Open-Meteo + scikit-learn baseline.
+- Real-Time Multi-User Network Chat System: Python TCP sockets/threading, design capacity up to 50 users.
+- Drug Information Database: MySQL schema and queries.
+- IoT Smart Pendulum: Arduino LDR/laser experimental physics data.
+- Mennation Design Studio website (live): https://www.mennation.studio/
+
+## Freelance services (alongside studies; scope and price agreed before work)
+- Data Science & AI projects: from $80/project
+- Backend system development: from $120/project
+- Web & portfolio development: from $60/project
+- IoT & embedded prototypes: from $70/project
+- Database design & MySQL: from $50/project
+- 1-on-1 tech tutoring: $15/hour
+
+## Links
+- Portfolio: https://alikassap.website/
+- LinkedIn: https://www.linkedin.com/in/ali-ahmed00
+- GitHub: https://github.com/AliAhmedKhalil-cs
+- ORCID: https://orcid.org/0009-0004-0420-6142
+- CV: https://alikassap.website/Ali_Ahmed_Khalil_AI_Data_Science_CV.pdf
+- Email: lyksab105@gmail.com
